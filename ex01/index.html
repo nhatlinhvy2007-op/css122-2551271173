@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bài 01 — Trang thơ Bốn mùa</title>
+  <title>Bài 01 - Trang thơ Bốn mùa</title>
   <style>
     :root {
-      --mau-nen-khung: #FFFDE7;
-      --mau-vien: #9E9E9E;
-      --mau-do: #D40000;
-      --mau-hong: #FFD9E6;
-      --mau-xanh: #0033CC;
-      --rong-khung: 640px;
+      --nen-tho: #FFFDE7;
+      --vien: #9E9E9E;
+      --do: #D40000;
+      --hong: #FFD9E6;
+      --xanh: #0033CC;
     }
 
     * {
@@ -19,53 +18,52 @@
     }
 
     body {
-      margin: 0;
       min-height: 100vh;
+      margin: 0;
       display: flex;
       justify-content: center;
       align-items: center;
-      background-color: #F5F5F5;
-      font-family: "Times New Roman", Times, serif;
-      padding: 24px 12px;
+      padding: 24px;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
     }
 
     .khung-tho {
-      width: var(--rong-khung);
+      width: 640px;
       max-width: 100%;
-      background-color: var(--mau-nen-khung);
-      border: 1px solid var(--mau-vien);
       padding: 24px;
       text-align: center;
+      background: var(--nen-tho);
+      border: 1px solid var(--vien);
     }
 
-    .khung-tho h1 {
-      color: var(--mau-do);
-      background-color: var(--mau-hong);
-      font-size: 26px;
-      font-weight: bold;
-      padding: 6px 0;
+    h1 {
       margin: 0 0 20px;
+      padding: 6px 0;
+      color: var(--do);
+      background: var(--hong);
+      font-size: 26px;
     }
 
     .kho {
+      margin: 16px 0;
       font-style: italic;
       line-height: 1.7;
-      margin: 16px 0;
     }
 
     .xanh {
-      color: var(--mau-xanh);
+      color: var(--xanh);
     }
 
     .do {
-      color: var(--mau-do);
+      color: var(--do);
     }
 
-    .khung-tho hr {
+    hr {
       width: 55%;
-      border: none;
-      border-top: 1px solid var(--mau-xanh);
-      margin: 16px auto;
+      border: 0;
+      border-top: 1px solid var(--xanh);
+      margin: 18px auto;
     }
   </style>
 </head>
